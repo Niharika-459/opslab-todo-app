@@ -11,7 +11,8 @@ jobs:
   backend:
     name: Backend Validation
     runs-on: ubuntu-latest
-
+    env:
+      SQLITE_DB_LOCATION: /tmp/todos/todo.db
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
